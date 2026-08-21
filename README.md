@@ -38,7 +38,9 @@ graph TD
     Lakehouse --> Model
     Model --> Dashboard 
 ```
-# **JUST A PREVIEW. PLEASE REFER TO END-TO-END STEPS FROM STEPS FOR GSCP DOC**
+> 💡 **Note:**
+# The visuals below provide a summary preview of the dashboard and pipeline execution. For complete step-by-step instructions, raw PySpark notebooks, and DAX configurations, please refer to the **End-to-End Setup Guide (`GUIDE`)** in this repository.
+
 ![Power BI](https://img.shields.io/badge/Power_BI-%23F2C811.svg?style=for-the-badge&logo=powerbi&logoColor=black)
 **#Power Bi Reports**
 <img width="829" height="526" alt="image" src="https://github.com/user-attachments/assets/cfc45202-e979-4e69-baec-bd0a0e1b878d" />
